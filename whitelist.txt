@@ -5,8 +5,8 @@
 # SPECIAL FOR TUNNEL APP!
 # https://github.com/hussaroff/tunnel
 #
-# UPLOADED: 2026-12-02 11:17:32 UTC
-# STATS: 78 NODES / 62 SOURCES
+# UPLOADED: 2026-12-02 14:56:38 UTC
+# STATS: 70 NODES / 62 SOURCES
 vless://db80088c-32a1-4cb8-a907-0f3cb7844152@ru1.japancase.site:443?encryption=none&flow=xtls-rprx-vision&pbk=SiwxBWpYrdcS70DDnr0yBrTgpJY-MiqKiOs3_yjK1Cc&security=reality&sid=5b555442d5975d6b&sni=ru1.japancase.site&type=tcp&fp=ios#%40getmyvpn
 vless://db80088c-32a1-4cb8-a907-0f3cb7844152@ru1.japancase.site:443?encryption=none&flow=xtls-rprx-vision&pbk=SiwxBWpYrdcS70DDnr0yBrTgpJY-MiqKiOs3_yjK1Cc&security=reality&sid=5b555442d5975d6b&sni=ru1.japancase.site&type=tcp&fp=safari#%40getmyvpn
 vless://db80088c-32a1-4cb8-a907-0f3cb7844152@185.76.241.241:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=SiwxBWpYrdcS70DDnr0yBrTgpJY-MiqKiOs3_yjK1Cc&security=reality&sid=5b555442d5975d6b&sni=ru1.japancase.site&type=tcp#%40getmyvpn
@@ -23,25 +23,17 @@ vless://db80088c-32a1-4cb8-a907-0f3cb7844152@ru1.japancase.site:443?security=rea
 vless://4e2534df-7edd-40a7-9da9-9e8eb80cd4e9@46.149.68.20:2101?&security=reality&flow=xtls-rprx-vision&pbk=4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U&sid=af6bd9c40ec3b19b&fp=firefox&sni=ads.x5.ru&type=tcp&headerType=none&host=ads.x5.ru&path=%2F#%40getmyvpn
 vless://4e2534df-7edd-40a7-9da9-9e8eb80cd4e9@46.149.68.20:2101?encryption=none&flow=xtls-rprx-vision&pbk=4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U&security=reality&sid=af6bd9c40ec3b19b&sni=ads.x5.ru&type=tcp&fp=random#%40getmyvpn
 vless://4e2534df-7edd-40a7-9da9-9e8eb80cd4e9@46.149.68.20:2101?encryption=none&flow=xtls-rprx-vision&pbk=4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U&security=reality&sid=af6bd9c40ec3b19b&sni=ads.x5.ru&type=tcp&fp=safari#%40getmyvpn
+vless://4e2534df-7edd-40a7-9da9-9e8eb80cd4e9@46.149.68.20:2101?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ads.x5.ru&pbk=4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U&sid=af6bd9c40ec3b19b&fp=firefox#%40getmyvpn
+vless://1e572683-ff89-4d50-a649-6ccaceacecea@185.134.201.226:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=1V__35VyFTXeyxkk0_IyLXJxDPv7KeRs44Nr1_SLZ18&security=reality&sid=59eee550a1014198&sni=voidbytes.dev&spx=%2F&type=raw#%40getmyvpn
+vless://cfa7fab8-9aef-4291-b4a2-9b0fd464457a@185.134.203.106:443?encryption=none&flow=xtls-rprx-vision&fp=ios&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&security=reality&sid=db04ce8bdb8900f1&sni=1.3.3.7&type=raw#%40getmyvpn
 vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?security=tls&fp=firefox&sni=ktbglppbcjbtwbwidu.fcloudservices.site#%40getmyvpn
-vless://cfa7fab8-9aef-4291-b4a2-9b0fd464457a@185.134.203.106:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=edge&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&sni=1.3.3.7#%40getmyvpn
 vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?type=tcp&security=tls&fp=edge&sni=oecxdhvdfbmwptoldi.fcloudservices.lat#%40getmyvpn
-vless://342675b7-e036-43f0-bf1a-fa341c91202c@coughed-gongs.freevideochats.org:443?type=xhttp&security=reality&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&sni=worldoftanks.eu&host=worldoftanks.eu&mode=auto#%40getmyvpn
-vless://cc7e05d4-33de-4fc5-862b-391484e5ae28@185.104.192.15:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=edge&pbk=xqehLZqTiz95Kl9cwjKj3B4YHfDUYPM0f3HCgDhD3TM&sid=83c407fc48bbc706&sni=6583f4t.ge2.h1clayd.shop#%40getmyvpn
-vless://287a536d-4433-4d4e-b688-3fc5542b2a40@94.103.183.68:10004?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3&sni=da1c91t.es2.h1clayd.click#%40getmyvpn
 vless://0bd8c571-79e9-413a-8d82-e59ee8654834@main.novaencrypt.com:443?type=grpc&security=reality&fp=firefox&pbk=_wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs&sid=a2c90a606765ae2f&sni=main.novaencrypt.com&serviceName=api.v1.StreamService#%40getmyvpn
-vless://cc7e05d4-33de-4fc5-862b-391484e5ae28@185.104.192.15:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=xqehLZqTiz95Kl9cwjKj3B4YHfDUYPM0f3HCgDhD3TM&sid=83c407fc48bbc706&sni=6583f4t.ge2.h1clayd.shop#%40getmyvpn
-vless://287a536d-4433-4d4e-b688-3fc5542b2a40@94.103.183.68:10005?type=grpc&security=reality&fp=firefox&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&sid=5bdc33e6167b1475&sni=ec5a2bg.es2.h1clayd.click&mode=gun&serviceName=fbff9296e4c2#%40getmyvpn
 vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&sid=a3a578ab&sni=www.apple.com#%40getmyvpn
-vless://342675b7-e036-43f0-bf1a-fa341c91202c@5.8.93.203:443?type=xhttp&security=reality&fp=firefox&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&sni=worldoftanks.eu&mode=auto#%40getmyvpn
 vless://0bd8c571-79e9-413a-8d82-e59ee8654834@88.216.211.210:443?type=grpc&security=reality&fp=firefox&pbk=_wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs&sid=a2c90a606765ae2f&sni=main.novaencrypt.com&serviceName=api.v1.StreamService#%40getmyvpn
 vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&sid=a3a578ab&sni=www.apple.com#%40getmyvpn
-vless://8a55aaa4-afc2-4317-86c1-2d15dfb7cf29@srvv.avirecloud.ru:10005?type=grpc&security=reality&fp=chrome&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&sid=5bdc33e6167b1475&sni=ec5a2bg.es2.h1clayd.click&serviceName=fbff9296e4c2#%40getmyvpn
 vless://00000000-0000-0001-0000-000000000000@31.184.219.19:443?type=tcp&security=tls&fp=firefox&sni=vmyjfvigssadxspypl.fcloudservices.site#%40getmyvpn
 vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&sid=a3a578ab&sni=www.apple.com#%40getmyvpn
-vless://8a55aaa4-afc2-4317-86c1-2d15dfb7cf29@srvv.avirecloud.ru:10004?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3&sni=da1c91t.es2.h1clayd.click#%40getmyvpn
-vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&sid=a3a578ab&sni=www.apple.com#%40getmyvpn
-vless://8a55aaa4-afc2-4317-86c1-2d15dfb7cf29@srvv.avirecloud.ru:10006?type=xhttp&security=reality&fp=chrome&pbk=tr6X8GNw07O9IWZDjEMbpAtZADdxINCV4R_cQe2BlGQ&sid=dcbb9788acdda38b&sni=b99f90x.es2.h1clayd.click&path=/1ea3c31d6df9&mode=auto#%40getmyvpn
 vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?security=none&type=xhttp&path=%2F&packetEncoding=xudp&mode=auto&encryption=none#%40getmyvpn
 vmess://eyJ2IjoiMiIsInBzIjoiQGdldG15dnBuIiwiYWRkIjoiMTg1LjE3Ny4yMjkuOTUiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwicGF0aCI6IiIsImFscG4iOiIiLCJmcCI6IiJ9
 vmess://eyJ2IjoiMiIsInBzIjoiQGdldG15dnBuIiwiYWRkIjoiMTg1LjE3Ny4yMjkuOTUiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImZwIjoiY2hyb21lIiwic25pIjoieG1maGxweS5jb20iLCJob3N0IjoiIiwicGF0aCI6IiIsImFscG4iOiIifQ
@@ -58,22 +50,22 @@ vless://774c9b17-929d-464a-bff6-08fa22cc5742@91.215.43.114:443?path=/gateway/v1/
 vless://c7609676-36b4-4cfa-802a-38bb491b4103@subgift5.gcorecdn.com:443?encryption=mlkem768x25519plus.native.0rtt.msomSxZt7RPTqn2yr5wOCc4S8M18e1lvtoJyz23ZRWU&flow=xtls-rprx-vision&security=tls&sni=subgift5.gcorecdn.com&type=ws&host=subgift5.gcorecdn.com&path=/t.me-SubGift#%40getmyvpn
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@91.238.123.9:443?security=reality&encryption=none&pbk=UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY&headerType=none&fp=chrome&type=tcp&sni=04535dt.us8.h1clayd.click&sid=ba2a3dce62b99092#%40getmyvpn
 vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&sid=a3a578ab&type=tcp&headerType=none&host=Telegram-Leviko_v2ray#%40getmyvpn
-vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.apple.com&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&sid=a3a578ab#%40getmyvpn
 vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?flow=xtls-rprx-vision&fp=firefox&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&security=reality&sid=a3a578ab&sni=www.apple.com&type=tcp#%40getmyvpn
+vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?flow=xtls-rprx-vision&fp=random&host=www.apple.com&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&security=reality&sid=a3a578ab&sni=www.apple.com&type=tcp#%40getmyvpn
 vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&encryption=none&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a3a578ab#%40getmyvpn
+vless://4e2534df-7edd-40a7-9da9-9e8eb80cd4e9@46.149.68.20:2101?encryption=none&flow=xtls-rprx-vision&pbk=4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U&security=reality&sid=af6bd9c40ec3b19b&sni=ads.x5.ru&type=tcp&fp=edge#%40getmyvpn
 vless://db80088c-32a1-4cb8-a907-0f3cb7844152@ru1.japancase.site:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ru1.japancase.site&pbk=SiwxBWpYrdcS70DDnr0yBrTgpJY-MiqKiOs3_yjK1Cc&sid=5b555442d5975d6b&fp=chrome#%40getmyvpn
 vless://db80088c-32a1-4cb8-a907-0f3cb7844152@ru1.japancase.site:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ru1.japancase.site&pbk=SiwxBWpYrdcS70DDnr0yBrTgpJY-MiqKiOs3_yjK1Cc&sid=5b555442d5975d6b&fp=edge#%40getmyvpn
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@91.238.123.9:443?security=reality&type=raw&packetEncoding=xudp&sni=04535dt.us8.h1clayd.click&fp=firefox&sid=ba2a3dce62b99092&pbk=UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY#%40getmyvpn
 vmess://eyJhZGQiOiIxODUuMTc3LjIyOS45NSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IkBnZXRteXZwbiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ
+vless://774c9b17-929d-464a-bff6-08fa22cc5742@91.215.43.114:443?&security=tls&sni=session.stream-stars.org&type=ws&headerType=none&host=session.stream-stars.org&path=%2Fgateway%2Fv1%2Fws%2F791f9a4d19f715c2ffaedfbaf99d88bd#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjIxNS4xMzIuMTg6MTk5OTk=#%40getmyvpn
-vless://cfa7fab8-9aef-4291-b4a2-9b0fd464457a@185.134.203.106:443?encryption=none&type=tcp&security=reality&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&sni=1.3.3.7&fp=firefox&flow=xtls-rprx-vision#%40getmyvpn
 vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?security=tls&type=tcp&packetEncoding=xudp&sni=oecxdhvdfbmwptoldi.fcloudservices.lat&fp=chrome&encryption=none#%40getmyvpn
 vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?flow=xtls-rprx-vision&fp=random&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&security=reality&sid=a3a578ab&sni=www.apple.com&type=tcp#%40getmyvpn
-vless://77998cc6-8a4d-4251-b974-ebff48a84c4d@95.129.236.117:443?alpn=http/1.1&encryption=none&fp=chrome&host=cdn.dash.gearmonster.org&path=/edge/node8/push&security=tls&sni=cdn.dash.gearmonster.org&type=ws#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjIxNS4xMzIuOToxOTk5OQ==#%40getmyvpn
 vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?security=tls&fp=chrome&sni=ktbglppbcjbtwbwidu.fcloudservices.site&type=tcp&headerType=none&path=/#%40getmyvpn
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@185.222.43.175:443?security=tls&type=ws&sni=jp3.yohototo.top&path=%2Ftyxyws&host=jp3.yohototo.top#%40getmyvpn
 vless://0bd8c571-79e9-413a-8d82-e59ee8654834@88.216.130.34:443?fp=ios&pbk=EKVT5heetj1N0oZw-GgZqPc5TNnOTRFKfPdSZvQpmCI&security=reality&serviceName=stats.v1.MetricsService&sid=349f9f0a3b3c50ea&sni=push.shiftsforge.com&type=grpc#%40getmyvpn
-vless://cfa7fab8-9aef-4291-b4a2-9b0fd464457a@185.134.203.106:443?security=reality&encryption=none&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=1.3.3.7&sid=db04ce8bdb8900f1#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.18:19999#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.9:19999#%40getmyvpn
 vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&encryption=none&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a3a578ab#%40getmyvpn
