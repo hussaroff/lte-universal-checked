@@ -5,7 +5,7 @@
 # SPECIAL FOR TUNNEL APP!
 # https://github.com/hussaroff/tunnel
 #
-# UPLOADED: 2026-12-09 16:38:03 UTC
+# UPLOADED: 2026-12-09 20:09:48 UTC
 # STATS: 62 NODES / 62 SOURCES
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=chrome#%40getmyvpn
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=edge#%40getmyvpn
@@ -13,18 +13,15 @@ vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=ios#%40getmyvpn
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=qq#%40getmyvpn
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=safari#%40getmyvpn
-vless://e96603b7-5670-4bba-af98-49c9f185e100@95.167.57.40:8444?encryption=none&flow=xtls-rprx-vision-udp443&fp=firefox&pbk=nOMWYHoXc-7jjG7opszDSvmGwQk9tWkLgQ_bnLPXAnU&security=reality&sid=5e880b8b43771a4f&sni=passport.yandex.ru&type=raw#%40getmyvpn
-vless://3dbeb78f-7efd-4d95-ad88-099f2a1223b8@178.250.243.188:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=V_Lc6dhzbhPfzXidPMfntqGgp-Dq-F7dJLUP3ao471U&security=reality&sni=majorik.arbyzbyz.top&type=raw#%40getmyvpn
 vless://688af678-b53f-4759-ac5f-d97b2371527d@185.134.203.106:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&security=reality&sid=db04ce8bdb8900f1&sni=1.3.3.7&type=raw#%40getmyvpn
-vless://625b079b-68be-4b12-9fcc-17e6b467c261@81.163.22.175:4443?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=KIA2cXP0NCnJ3EuwRI4pPENSWhf17D_GJFaRetPfkEM&security=reality&sid=eb2d4d05fe8ae476&sni=eh.vk.ru&type=raw#%40getmyvpn
-vless://6714020f-7561-4de9-932e-d81e8a347850@95.129.236.22:443?alpn=http%2F1.1&encryption=none&fp=safari&path=%2Fgateway%2Fv1%2Fws%2F9eff735f656f350b5b60be76b5ebe11e&security=tls&sni=albums.play.stream-stars.org&type=ws#%40getmyvpn
-vless://63b27e94-9aae-47f4-b92d-a5b0c736d9f3@185.86.145.216:10458?encryption=none&extra=null&fp=qq&mode=auto&path=%2FaFlS06iNEzhdEdIa&pbk=NcusujNOLaj9kiNIAMzg3BKdb3WYXMdkCgfeNHyie1E&security=reality&sid=67ca97db5f330f5f&sni=max.ru&type=xhttp#%40getmyvpn
+vless://81d586b4-d555-491d-b72b-81bbeae1258d@185.178.208.140:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&security=tls&sni=cubeland.top&type=ws#%40getmyvpn
 vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?type=tcp&security=tls&fp=edge&sni=oecxdhvdfbmwptoldi.fcloudservices.lat#%40getmyvpn
-vless://625b079b-68be-4b12-9fcc-17e6b467c261@81.163.22.175:4443?security=reality&flow=xtls-rprx-vision&fp=edge&pbk=KIA2cXP0NCnJ3EuwRI4pPENSWhf17D_GJFaRetPfkEM&sid=eb2d4d05fe8ae476&sni=eh.vk.ru#%40getmyvpn
 vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?type=tcp&security=tls&fp=safari&sni=oecxdhvdfbmwptoldi.fcloudservices.lat#%40getmyvpn
 vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?type=tcp&security=tls&fp=chrome&sni=ktbglppbcjbtwbwidu.fcloudservices.site#%40getmyvpn
 vless://63b27e94-9aae-47f4-b92d-a5b0c736d9f3@185.86.145.216:10458?type=xhttp&security=reality&fp=randomized&pbk=NcusujNOLaj9kiNIAMzg3BKdb3WYXMdkCgfeNHyie1E&sid=67ca97db5f330f5f&sni=max.ru&path=/aFlS06iNEzhdEdIa&mode=auto#%40getmyvpn
 vless://8b557c27-da14-4947-92d5-bbb75283c1b4@88.216.130.35:443?type=grpc&security=reality&fp=firefox&pbk=YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg&sid=1ffa7edc68cbee82&sni=store.shiftsforge.com&mode=gun&serviceName=sync.v1.RelayService#%40getmyvpn
+vless://8b557c27-da14-4947-92d5-bbb75283c1b4@88.216.130.35:443?type=grpc&security=reality&fp=firefox&pbk=YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg&sid=1ffa7edc68cbee82&sni=store.shiftsforge.com&mode=gun&serviceName=sync.v1.RelayService&spx=/v/7zpgaxfzqzed6#%40getmyvpn
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@91.238.123.9:443?type=raw&security=reality&fp=firefox&pbk=UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY&sid=ba2a3dce62b99092&sni=04535dt.us8.h1clayd.click#%40getmyvpn
 vless://9f8eb995-e392-41e8-94c4-ba8d84c96030@185.224.210.89:443?type=tcp&security=reality&fp=firefox&pbk=UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg&sid=31&sni=google.com#%40getmyvpn
 vless://43875cea-4940-4e9c-8362-b3858171968f@ch3.skskks.top:8443?type=grpc&security=reality&fp=firefox&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&sid=81628ceb&sni=ch3.skskks.top&mode=gun#%40getmyvpn
 vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8443?type=grpc&security=reality&fp=firefox&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&sid=81628ceb&sni=ch3.skskks.top&mode=gun#%40getmyvpn
@@ -32,14 +29,19 @@ vless://6bdb99f8-ff57-48de-bc83-f81339e95337@88.216.130.52:443?type=grpc&securit
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUeVdJeTZwYWlGVVg@38.99.82.34:443?#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.18:19999?#%40getmyvpn
 vmess://eyJhZGQiOiIxODUuMTc3LjIyOS45NSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJAZ2V0bXl2cG4iLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0
+vless://111230c1-6324-48cd-96f9-e35354de6da1@185.178.208.167:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fmakh-de%2F&security=tls&sni=inetdostup.com&type=ws#%40getmyvpn
 vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?security=tls&sni=ch3.skskks.top&alpn=h2&fp=firefox&type=xhttp&path=/xh&host=ch3.skskks.top&mode=auto&packetEncoding=xudp&encryption=none#%40getmyvpn
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.9:19999#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.18:19999#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.9:19999#%40getmyvpn
+vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?mode=auto&path=/xh&security=tls&alpn=h2&encryption=none&insecure=0&host=ch3.skskks.top&fp=chrome&type=xhttp&allowInsecure=0&sni=ch3.skskks.top#%40getmyvpn
+vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8443?mode=gun&security=reality&encryption=none&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&type=grpc&sni=ch3.skskks.top&sid=81628ceb#%40getmyvpn
+vless://8b557c27-da14-4947-92d5-bbb75283c1b4@88.216.130.35:443?encryption=none&fp=chrome&mode=gun&pbk=YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg&security=reality&serviceName=sync.v1.RelayService&sid=1ffa7edc68cbee82&sni=store.shiftsforge.com&spx=/v/7zpgaxfzqzed6&type=grpc#%40getmyvpn
+vless://9360ee71-271c-40f2-9252-579aa5b5ccc5@195.10.205.225:8503?flow=xtls-rprx-vision&security=tls&sni=tuzema.karzino-connected.com&alpn=h2,http/1.1&fp=chrome#%40getmyvpn
 vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8443/?type=grpc&encryption=none&flow=&sni=ch3.skskks.top&security=reality&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&sid=81628ceb#%40getmyvpn
-vless://5c44c7a4-327d-45d3-8dc1-d9a1c0da993b@46.182.24.234:443?security=reality&encryption=none&pbk=0kNvgruPzd9u70wqDKOBeSTGkg-xp80cNoQtbkqWm00&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=helper.x5.ru&sid=a931c1b4e496caa2#%40getmyvpn
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?security=tls&sni=d.nehtar.ru&alpn=http%2F1.1&fp=firefox&type=ws&path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&encryption=none#%40getmyvpn
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@91.238.123.9:443?security=reality&type=raw&packetEncoding=xudp&sni=04535dt.us8.h1clayd.click&fp=firefox&sid=ba2a3dce62b99092&pbk=UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY#%40getmyvpn
 vmess://eyJhZGQiOiIxODUuMTc3LjIyOS45NSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IkBnZXRteXZwbiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@185.81.164.139:443?security=reality&sni=bdc5a0t.lt3.h1clayd.click&type=tcp&fp=firefox&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3#%40getmyvpn
 vless://43875cea-4940-4e9c-8362-b3858171968f@ch3.skskks.top:8443?encryption=none&fp=chrome&mode=gun&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&security=reality&sid=81628ceb&sni=ch3.skskks.top&type=grpc#%40getmyvpn
 vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?encryption=none&fp=chrome&host=ch3.skskks.top&mode=auto&path=/xh&security=tls&sni=ch3.skskks.top&type=xhttp#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjIxNS4xMzIuMTg6MTk5OTk=#%40getmyvpn
@@ -47,6 +49,7 @@ vless://bae774e3-6813-41d2-8946-6e708bfa0a47@194.76.147.247:443?encryption=none&
 vmess://eyJ2IjoiMiIsInBzIjoiQGdldG15dnBuIiwiYWRkIjoiMTg1LjE3Ny4yMjkuOTUiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImZwIjoiY2hyb21lIiwic25pIjoieG1maGxweS5jb20iLCJob3N0IjoiIiwicGF0aCI6IiIsImFscG4iOiIifQ
 vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?security=tls&type=tcp&packetEncoding=xudp&sni=oecxdhvdfbmwptoldi.fcloudservices.lat&fp=chrome&encryption=none#%40getmyvpn
 vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?type=xhttp&headerType=none&security=tls&encryption=none&sni=ch3.skskks.top&fp=firefox&alpn=h2&path=%2Fxh&host=ch3.skskks.top&mode=auto#%40getmyvpn
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@91.238.123.9:443?security=reality&encryption=none&pbk=UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY&headerType=none&fp=chrome&type=tcp&sni=04535dt.us8.h1clayd.click&sid=ba2a3dce62b99092#%40getmyvpn
 vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?alpn=h2&encryption=none&fp=chrome&host=ch3.skskks.top&mode=auto&path=/xh&security=tls&sni=ch3.skskks.top&type=xhttp#%40getmyvpn
 vless://8b557c27-da14-4947-92d5-bbb75283c1b4@88.216.130.35:443?encryption=none&security=reality&sni=store.shiftsforge.com&pbk=YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg&sid=1ffa7edc68cbee82&fp=firefox&type=grpc&serviceName=sync.v1.RelayService#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjIxNS4xMzIuOToxOTk5OQ==#%40getmyvpn
@@ -57,15 +60,12 @@ vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?encryption=none
 vless://9f8eb995-e392-41e8-94c4-ba8d84c96030@185.224.210.89:443?encryption=none&type=tcp&security=reality&sni=google.com&pbk=UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg&sid=31&fp=chrome#%40getmyvpn
 vless://43875cea-4940-4e9c-8362-b3858171968f@ch3.skskks.top:8010?type=xhttp&headerType=none&security=tls&encryption=none&sni=ch3.skskks.top&fp=chrome&alpn=h2&path=%2Fxh&host=ch3.skskks.top#%40getmyvpn
 vless://f7b106e5-16d8-43e7-99c4-1a36f53a67dd@194.76.147.247:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=fr-ufo.maxleshax.icu&fp=firefox&pbk=bpfkkYZz8a9UYFJbn_YXgBoJL9egwyxHiqznMpXyPT8&sid=71c5a02053cc07ed#%40getmyvpn
-trojan://DEVV-ACON@pme.acon-script.store:443?path=%2Facon-trojan-ws&security=tls&insecure=0&host=pme.acon-script.store&type=ws&allowInsecure=0&sni=pme.acon-script.store#%40getmyvpn
+trojan://DEVV-ACON@pme.acon-script.store:443?allowInsecure=1&sni=pme.acon-script.store&type=ws&path=%2Facon-trojan-ws#%40getmyvpn
 vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?alpn=h2%2Chttp%2F1.1&security=tls&sni=oecxdhvdfbmwptoldi.fcloudservices.lat&type=tcp&fp=firefox#%40getmyvpn
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.9:19999#%40getmyvpn
 vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8443?encryption=none&type=grpc&security=reality&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&sni=ch3.skskks.top&sid=81628ceb#%40getmyvpn
-vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8443?mode=gun&security=reality&encryption=none&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&type=grpc&sni=ch3.skskks.top&sid=81628ceb#%40getmyvpn
-vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?security=tls&sni=oecxdhvdfbmwptoldi.fcloudservices.lat&type=tcp&fp=ios#%40getmyvpn
 vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?headerType=none&path=%2F&security=tls&sni=ktbglppbcjbtwbwidu.fcloudservices.site&type=tcp&fp=firefox#%40getmyvpn
 vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?security=tls&sni=oecxdhvdfbmwptoldi.fcloudservices.lat&type=tcp&fp=safari#%40getmyvpn
-vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8443?encryption=none&type=grpc&security=reality&sni=ch3.skskks.top&insecure=1&allowInsecure=1&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&sid=81628ceb#%40getmyvpn
 vmess://eyJhZGQiOiIxODUuMTc3LjIyOS45NSIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjEyNzAsInBzIjoiQGdldG15dnBuIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUeVdJeTZwYWlGVVg=@38.99.82.34:443#%40getmyvpn
-vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?mode=auto&path=/xh&security=tls&alpn=h2&encryption=none&insecure=0&host=ch3.skskks.top&fp=chrome&type=xhttp&allowInsecure=0&sni=ch3.skskks.top#%40getmyvpn
 vmess://eyJhZGQiOiIxODUuMTc3LjIyOS45NSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiJjaHJvbWUiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTI3MCwicHMiOiJAZ2V0bXl2cG4iLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0
