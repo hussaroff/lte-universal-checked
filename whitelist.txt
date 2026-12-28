@@ -5,18 +5,9 @@
 # SPECIAL FOR TUNNEL APP!
 # https://github.com/hussaroff/tunnel
 #
-# UPLOADED: 2026-12-28 02:20:58 UTC
-# STATS: 135 NODES / 63 SOURCES
-vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@88.218.66.208:443?security=tls&sni=juniper-willow.cdn.cachefleet.com&type=grpc&serviceName=3s7f80c9431676f3&fp=firefox#%40getmyvpn
-vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@88.218.66.208:443?security=tls&sni=juniper-willow.cdn.cachefleet.com&type=grpc&serviceName=3s7f80c9431676f3&fp=ios#%40getmyvpn
-vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@88.218.66.208:443?security=tls&sni=juniper-willow.cdn.cachefleet.com&type=grpc&serviceName=3s7f80c9431676f3&fp=qq#%40getmyvpn
-vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@88.218.66.208:443?security=tls&sni=juniper-willow.cdn.cachefleet.com&type=grpc&serviceName=3s7f80c9431676f3&fp=safari#%40getmyvpn
-vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@88.218.66.208:443?type=grpc&security=tls&fp=chrome&sni=juniper-willow.cdn.cachefleet.com&serviceName=3s7f80c9431676f3#%40getmyvpn
-vless://3825dcb0-bc7e-4c8a-832e-b6d74c98e219@claude.prem-ai.shop:443?type=ws&security=tls&sni=claude.prem-ai.shop&fp=chrome&alpn=http%2F1.1&path=%2Fgateway%2Fv1%2Fws%2F0b9a45f442be0384dc7d896585f0f588&host=claude.prem-ai.shop#%40getmyvpn
-vless://b58595d4-6d66-4d5b-abdb-dcb1105ca1c5@95.163.232.177:2096?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=TE8g5zT_LbCNCcHJ2jdWmviyIUKzbGIH1K9Ii8oCFhs&security=reality&sid=8a2ea7b1b6469e8b&sni=reg-msk2.larchdock.com&type=raw#%40getmyvpn
+# UPLOADED: 2026-12-28 06:03:55 UTC
+# STATS: 129 NODES / 63 SOURCES
 vless://17213fe7-767f-40ad-8012-71721994ecd3@5.178.85.33:443?encryption=none&flow=xtls-rprx-vision&fp=ios&security=tls&sni=vk.mensnewspaper.ru&type=raw#%40getmyvpn
-vless://6fce3f1b-ef29-4d0d-95bb-f0cf7721e269@185.86.145.141:20001?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&security=reality&sid=4326&sni=onf.ru&type=raw#%40getmyvpn
-vless://187a5654-dea9-4637-b072-eb0580387ea6@185.86.145.62:11340?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=eA0LcbfOAZPK-RvFD2gOLUBEyjKZ6iTpkQK4iiPFGhQ&security=reality&sid=488458f79bd1ca25&sni=pic.rutubelist.ru&type=raw#%40getmyvpn
 vless://a08a6704-b6c0-4893-bdf2-da13f935e58f@185.253.118.245:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw&sid=cd62f7ddf72a2dcc&sni=www.ubuntu.com#%40getmyvpn
 vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@88.218.44.9:443?type=xhttp&security=reality&fp=firefox&pbk=Rt2wltCWOxIroFggNWMudZDBJXls8DsF4icaWqxKDk8&sni=www.epson.com&mode=auto#%40getmyvpn
 vless://a08a6704-b6c0-4893-bdf2-da13f935e58f@185.253.118.245:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw&sid=cd62f7ddf72a2dcc&sni=www.ubuntu.com#%40getmyvpn
@@ -24,19 +15,18 @@ vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@88.218.44.9:8443?type=grpc&security
 vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@88.218.44.9:8443?type=grpc&security=reality&fp=firefox&pbk=Rt2wltCWOxIroFggNWMudZDBJXls8DsF4icaWqxKDk8&sni=www.epson.com&serviceName=TunService#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.133.9:19999?#%40getmyvpn
 vless://f04d31ee-b6f8-41e3-9465-d91d5713f68d@79.141.167.137:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=IB0cimaWIrzQla0Lz2jPyQQkoSx7d99kU5TxMroOqVg&sid=52b943d92ae0740f&sni=www.ubuntu.com#%40getmyvpn
+vless://4fdc12a9-b2d0-46ca-acb3-0d6fcfdd1625@185.236.25.18:443?type=grpc&security=reality&fp=firefox&pbk=wsTPA5ud70dfMBWUcRrSqnhHGgwQHJAAgh4kb_1SAiA&sid=15911a8bdcf11123&sni=es-2.cdn.fast1984.io&serviceName=grpc#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.222.203.9:19999#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@217.79.117.20:19999#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@217.79.119.67:19999#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.222.203.18:19999#%40getmyvpn
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.152.155.208:19999#%40getmyvpn
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.99.82.131:19999#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.9:19999#%40getmyvpn
-vless://00000000-0000-0001-0000-000000000000@cdn.playremote.stream:443?security=tls&sni=cdn.playremote.stream&fp=chrome&type=ws&path=/session-ws&host=cdn.playremote.stream&packetEncoding=xudp&encryption=none#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.99.82.160:19999#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.18:19999#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@87.229.48.9:19999#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.99.82.154:19999#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.99.82.22:19999#%40getmyvpn
-vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@trx.tools:443?security=tls&sni=trx.tools&alpn=http/1.1&fp=edge&type=ws&path=/api/v2/partner-ddg/&host=s677777.autokupol.ru&packetEncoding=xudp&encryption=none#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.231.233.146:19999#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.18:19999#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.9:19999#%40getmyvpn
@@ -59,6 +49,7 @@ vmess://eyJhZGQiOiIxODUuMjIyLjIwMy42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhv
 vmess://eyJ2IjoiMiIsInBzIjoiQGdldG15dnBuIiwiYWRkIjoiODcuMjI5LjQ4LjE1IiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJhbHBuIjoiIiwiZnAiOiJjaHJvbWUiLCJpbnNlY3VyZSI6IjAiLCJ2Y24iOiIiLCJwY3MiOiIiLCJhbGxvd0luc2VjdXJlIjowLCJob3N0IjoiIiwicGF0aCI6IiJ9
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.215.133.16:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%40getmyvpn
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.48.16:52014?security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%40getmyvpn
+vless://43875cea-4940-4e9c-8362-b3858171968f@ch3.skskks.top:8010?security=tls&type=xhttp&path=%2Fxh&host=ch3.skskks.top&packetEncoding=xudp&alpn=h2&sni=ch3.skskks.top&fp=chrome&encryption=none#%40getmyvpn
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.215.132.7:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%40getmyvpn
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.215.132.16:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%40getmyvpn
 vmess://eyJhZGQiOiIxODUuMjE1LjEzMy4xNSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJAZ2V0bXl2cG4iLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0
@@ -70,10 +61,12 @@ vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8443/?type=grpc&encr
 vmess://eyJ2IjoiMiIsInBzIjoiQGdldG15dnBuIiwiYWRkIjoiODcuMjI5LjQ4LjYiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImhvc3QiOiIiLCJwYXRoIjoiIiwiYWxwbiI6IiIsImZwIjoiIn0
 vless://43875cea-4940-4e9c-8362-b3858171968f@ch3.skskks.top:8443?encryption=none&fp=chrome&mode=gun&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&security=reality&sid=81628ceb&sni=ch3.skskks.top&type=grpc#%40getmyvpn
 vless://df8e499f-c469-4b96-b230-6d205b6281b7@79.141.172.225:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=-t3Ja2o76YJsoP7NGmbLo6IizdSA1cPy7DHBRNpergQ&sid=6520e95e18259743&sni=www.ubuntu.com&encryption=none#%40getmyvpn
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.99.82.131:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%40getmyvpn
 vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?encryption=none&fp=chrome&host=ch3.skskks.top&mode=auto&path=/xh&security=tls&sni=ch3.skskks.top&type=xhttp#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjIxNS4xMzIuMTg6MTk5OTk=#%40getmyvpn
 vless://06a3a1e6-5ab7-425c-8e25-15a7845dc59a@185.235.137.80:443?security=tls&flow=xtls-rprx-vision&fp=chrome&alpn=h2,http/1.1&sni=de9.hagrid-connected.com&type=tcp&headerType=none&path=/#%40getmyvpn
 vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8443/?type=grpc&encryption=none&flow=&sni=ch3.skskks.top&security=reality&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&sid=81628ceb#%40getmyvpn
+vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@88.218.44.9:443?security=reality&sni=www.epson.com&fp=firefox&pbk=Rt2wltCWOxIroFggNWMudZDBJXls8DsF4icaWqxKDk8&type=xhttp&path=%2F&mode=auto&encryption=none#%40getmyvpn
 vmess://eyJhZGQiOiIxODUuMjMxLjIzMy4xNDYiLCJhaWQiOiIwIiwiZnAiOiJmaXJlZm94IiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJAZ2V0bXl2cG4iLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0
 vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?type=xhttp&headerType=none&security=tls&encryption=none&sni=ch3.skskks.top&fp=firefox&alpn=h2&path=%2Fxh&host=ch3.skskks.top&mode=auto#%40getmyvpn
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.215.133.7:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%40getmyvpn
@@ -86,6 +79,7 @@ vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?security=none&ty
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.35.7:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#%40getmyvpn
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.99.82.160:19999#%40getmyvpn
 vless://a08a6704-b6c0-4893-bdf2-da13f935e58f@185.253.118.245:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw&security=reality&sid=cd62f7ddf72a2dcc&sni=www.ubuntu.com&type=tcp#%40getmyvpn
+vmess://eyJhZGQiOiIxODUuMjIyLjIwMy44IiwiYWlkIjoiMCIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQGdldG15dnBuIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.48.7:52014?security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%40getmyvpn
 vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?encryption=none&fp=firefox&host=ch3.skskks.top&mode=auto&path=%2Fxh&security=tls&sni=ch3.skskks.top&type=xhttp#%40getmyvpn
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.35.16:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%40getmyvpn
@@ -101,8 +95,8 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.222.203.16:52014?security=reali
 vless://9744a73b-359d-4524-818d-0935f015692c@213.35.126.38:443?security=none&type=ws#%40getmyvpn
 vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@88.218.44.9:8443?security=reality&sni=www.epson.com&fp=firefox&pbk=Rt2wltCWOxIroFggNWMudZDBJXls8DsF4icaWqxKDk8&type=grpc&serviceName=TunService&mode=gun&encryption=none#%40getmyvpn
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.35.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#%40getmyvpn
-vless://df8e499f-c469-4b96-b230-6d205b6281b7@79.141.172.225:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=-t3Ja2o76YJsoP7NGmbLo6IizdSA1cPy7DHBRNpergQ&sid=6520e95e18259743&sni=www.ubuntu.com#%40getmyvpn
-vmess://eyJhZGQiOiIxODUuMjQyLjUuMjE4IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjEyNzAsInBzIjoiQGdldG15dnBuIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0
+vless://00000000-0000-0001-0000-000000000000@91.215.42.128:443?path=%2Fsession-ws&security=tls&alpn=http%2F1.1&encryption=none&host=cdn.dobrotogether.fun&fp=chrome&type=ws&allowInsecure=0&sni=cdn.dobrotogether.fun#%40getmyvpn
+vless://19e85cce-23f3-4a4b-b28d-56104bf245a3@185.253.116.84:443?security=reality&encryption=none&pbk=QpLsU91Oy3VtG-S7wJwUueTD_M0198Ez8tnZl7lnAH4&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=22c4396bd4bc#%40getmyvpn
 vmess://eyJ2IjoiMiIsInBzIjoiQGdldG15dnBuIiwiYWRkIjoiMTg1LjIxNS4xMzMuMTUiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoicmF3IiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0
 vmess://eyJhZGQiOiIxODUuMjIyLjIwMy44IiwiYWlkIjoiMCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6MTI3MCwicHMiOiJAZ2V0bXl2cG4iLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIifQ
 vmess://eyJhZGQiOiI4Ny4yMjkuNDguOCIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6bnVsbCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjEyNzAsInBzIjoiQGdldG15dnBuIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0
@@ -112,11 +106,13 @@ vmess://eyJhZGQiOiI4Ny4yMjkuMzUuOCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.133.18:19999#%40getmyvpn
 vmess://eyJhZGQiOiIyMTcuNzkuMTE5LjY3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoxMjcwLCJwcyI6IkBnZXRteXZwbiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.35.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%40getmyvpn
+vmess://eyJhZGQiOiIxODUuMjIyLjIwMy4xNyIsImFpZCI6IjAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOjEyNzAsInBzIjoiQGdldG15dnBuIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIn0
 vmess://eyJ2IjoiMiIsInBzIjoiQGdldG15dnBuIiwiYWRkIjoiODcuMjI5LjQ4LjYiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoicmF3IiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0
 vless://43875cea-4940-4e9c-8362-b3858171968f@ch3.skskks.top:8010?mode=auto&path=%2Fxh&security=tls&alpn=h2&encryption=none&insecure=0&host=ch3.skskks.top&fp=chrome&type=xhttp&allowInsecure=0&sni=ch3.skskks.top#%40getmyvpn
+vmess://eyJhZGQiOiIxODUuMjIyLjIwMy42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoxMTM3MSwicHMiOiJAZ2V0bXl2cG4iLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0
 vmess://eyJ2IjoiMiIsInBzIjoiQGdldG15dnBuIiwiYWRkIjoiODcuMjI5LjQ4LjE3IiwicG9ydCI6IjEyNzAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0
 vmess://eyJ2IjoiMiIsInBzIjoiQGdldG15dnBuIiwiYWRkIjoiMTg1LjIxNS4xMzIuMTciLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ
-vmess://eyJ2IjpudWxsLCJwcyI6IkBnZXRteXZwbiIsImFkZCI6IjE4NS4yNDIuNS4yMzQiLCJwb3J0IjoxMjcwLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsfQ
+vless://df8e499f-c469-4b96-b230-6d205b6281b7@79.141.172.225:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=-t3Ja2o76YJsoP7NGmbLo6IizdSA1cPy7DHBRNpergQ&sid=6520e95e18259743&sni=www.ubuntu.com#%40getmyvpn
 vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?security=tls&encryption=none&insecure=0&headerType=none&fp=ios&type=tcp&allowInsecure=0&sni=oecxdhvdfbmwptoldi.fcloudservices.lat#%40getmyvpn
 vmess://eyJhZGQiOiI4Ny4yMjkuNDguNiIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoiQGdldG15dnBuIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0
 vmess://eyJ2IjpudWxsLCJwcyI6IkBnZXRteXZwbiIsImFkZCI6Ijg3LjIyOS40OC42IiwicG9ydCI6MTEzNzEsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGx9
@@ -125,13 +121,11 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.48.7:52014?security=reality&
 vmess://eyJhZGQiOiI4Ny4yMjkuNDguOCIsImFpZCI6MCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IkBnZXRteXZwbiIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 vmess://eyJ2IjpudWxsLCJwcyI6IkBnZXRteXZwbiIsImFkZCI6Ijg3LjIyOS40OC42IiwicG9ydCI6MTEzNzEsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6bnVsbCwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsfQ
 vless://19e85cce-23f3-4a4b-b28d-56104bf245a3@185.253.116.84:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=QpLsU91Oy3VtG-S7wJwUueTD_M0198Ez8tnZl7lnAH4&security=reality&sid=22c4396bd4bc&sni=www.cloudflare.com&type=tcp#%40getmyvpn
-vmess://eyJhZGQiOiIxODUuMjQyLjUuMjM0IiwiYWlkIjowLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjEyNzAiLCJwcyI6IkBnZXRteXZwbiIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.152.155.210:19999#%40getmyvpn
 vmess://eyJ2IjoiMiIsInBzIjoiQGdldG15dnBuIiwiYWRkIjoiODcuMjI5LjQ4LjE1IiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
-vmess://eyJhZGQiOiIyMTYuMTUyLjE1NS4yMDgiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMjcwLCJwcyI6IkBnZXRteXZwbiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ
 vmess://eyJhZGQiOiIxODUuMjE1LjEzMi4xNSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMTM3MSwicHMiOiJAZ2V0bXl2cG4iLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0
 vmess://eyJ2IjoiMiIsInBzIjoiQGdldG15dnBuIiwiYWRkIjoiMTg1LjIxNS4xMzMuOCIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
 vmess://eyJhZGQiOiIxODUuMjE1LjEzMi42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoxMTM3MSwicHMiOiJAZ2V0bXl2cG4iLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIiLCJ2Y24iOiIifQ
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.152.155.208:19999#%40getmyvpn
 vmess://eyJhZGQiOiI4Ny4yMjkuNDguMTUiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTEzNzEsInBzIjoiQGdldG15dnBuIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 vmess://eyJhZGQiOiIxODUuMjE1LjEzMi44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMjcwLCJwcyI6IkBnZXRteXZwbiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiJ9
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.35.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#%40getmyvpn
